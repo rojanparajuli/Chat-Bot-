@@ -1,0 +1,61 @@
+======================================================================
+📊 DIALOGUE CHATBOT PROJECT REPORT
+======================================================================
+
+Generated: 2025-12-05 13:22:28
+
+🤖 TRAINED MODELS
+----------------------------------------------------------------------
+
+HYBRID:
+  status: error
+  error: Can't get attribute 'HybridChatbot' on <module '__main__' from '/home/rojan/Desktop/dialogue_project/dashboard.py'>
+
+RETRIEVAL:
+  status: error
+  error: Can't get attribute 'RetrievalChatbot' on <module '__main__' from '/home/rojan/Desktop/dialogue_project/dashboard.py'>
+
+RULE_BASED:
+  status: error
+  error: Can't get attribute 'RuleBasedChatbot' on <module '__main__' from '/home/rojan/Desktop/dialogue_project/dashboard.py'>
+
+
+📊 DATASET INFORMATION
+----------------------------------------------------------------------
+
+PROCESSED:
+  rows: 3725
+  columns: 6
+  file: processed_dialogs.csv
+  size_mb: 0.28432655334472656
+
+TRAIN:
+  rows: 2949
+  columns: 10
+  file: split/train.csv
+  size_mb: 0.4299049377441406
+
+TEST:
+  rows: 369
+  columns: 10
+  file: split/test.csv
+  size_mb: 0.054429054260253906
+
+VAL:
+  rows: 369
+  columns: 10
+  file: split/val.csv
+  size_mb: 0.05388355255126953
+
+
+📈 PROJECT SUMMARY
+----------------------------------------------------------------------
+
+Total Models: 3
+Models Loaded: 0/3
+Total Data Size: 0.82 MB
+Total Model Size: 0.00 MB
+Total Project Size: 0.82 MB
+
+Dataset Splits: 4
+Total Rows: 7412
